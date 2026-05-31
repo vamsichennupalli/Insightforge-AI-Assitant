@@ -1,0 +1,38 @@
+# InsightForge — AI-Powered Business Intelligence Assistant
+# Install with: pip install -r requirements.txt
+
+# Core LangChain stack
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-community>=0.0.20
+langchain-ollama>=0.1.0
+langchain-text-splitters>=0.0.1
+
+# Vector store
+faiss-cpu>=1.7.4
+
+# Embeddings (sentence-transformers used when Ollama embedding model unavailable)
+sentence-transformers>=2.2.2
+
+# Data processing
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+openpyxl>=3.1.0
+pypdf>=3.0.0
+
+# Visualizations
+plotly>=5.15.0
+
+# Web UI
+streamlit>=1.28.0
+
+# Ollama (Python client)
+ollama>=0.1.0
+
+# LangGraph (for future agentic extensions)
+langgraph>=0.0.30
+
+# PDF utilities
+pdf2image>=1.16.0
+xmltodict>=0.13.0
